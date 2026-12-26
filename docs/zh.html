@@ -1,18 +1,27 @@
-<!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DUST RIOT · 狂沙暴走 — Mac</title><meta name="description" content="在沙暴里冲过测速门，甩开身后的装甲战车。或者开进废土矿坑，和另外七辆车争到最后。">
-<meta property="og:image" content="https://yueeli.github.io/DustRiot/pursuit.jpg">
-<link rel="stylesheet" href="style.css">
-<body><header><strong>DUST<span>RIOT</span></strong><a href="https://github.com/YueeLi/DustRiot">GitHub ↗</a><a href="index.html">English</a></header>
-<main><section><article><small>MAC &nbsp; / &nbsp; V4.1.1</small>
-<h1>狂沙<span>暴走</span></h1>
-<h2>黄沙里，别松油门。</h2><p>在沙暴里冲过测速门，甩开身后的装甲战车。或者开进废土矿坑，和另外七辆车争到最后。</p>
-<a class="cta" href="https://github.com/YueeLi/DustRiot/releases/download/v4.1.1/DustRiot-4.1.1-arm64.dmg">↓ &nbsp; 下载 Mac 版</a>
-<p class="meta">Apple 芯片 · macOS 14 或更高版本 · 简体中文 · 单机离线<br>DMG · 9.7 MiB &nbsp; / &nbsp; <a href="https://github.com/YueeLi/DustRiot/releases/download/v4.1.1/SHA256SUMS.txt">SHA-256</a> · <a href="#install">安装说明</a></p>
-</article><figure><video controls muted playsinline preload="none" poster="pursuit.jpg" src="chase.mp4" aria-label="巨兽追逐实机视频"></video>
-<figcaption>01 &nbsp; / &nbsp; 巨兽追逐　实机片段 · 无声 <span>00:15</span></figcaption></figure></section>
-<section><figure><img src="modes.jpg" alt="狂沙暴走"><figcaption>02 &nbsp; / &nbsp; 玩法大厅</figcaption></figure>
-<article><small>06 &nbsp; / &nbsp; MODES</small><h2>六种玩法，选一场开跑。</h2><p>巡回赛、末位淘汰、测速争霸、个人计时、巨兽追逐、废土竞技场。五种公路玩法共用六条赛道，竞技场有独立的矿坑地图。</p><p>选择玩法，再选赛道和车辆，按 Enter 确认。倒计时五秒，绿灯亮起后对手自动出发。提前按住 W 就能同步起步。</p>
-<div><label><kbd>W / ↑</kbd>给油</label><label><kbd>A / D</kbd>转向</label><label><kbd>S / ↓</kbd>刹车漂移</label><label><kbd>Space</kbd>氮气</label><label><kbd>C / V</kbd>切换视角 / 回望</label><label><kbd>Esc</kbd>暂停</label></div></article></section>
-<section id="install"><article><small>03 &nbsp; / &nbsp; MAC</small><h2>首次安装</h2><p>打开 DMG，将 Dust Riot 拖入“应用程序”，从那里启动。首次打开可能出现 macOS 安全提示。</p></article><article><p>应用采用本地签名，未经 Apple 公证。请先核对 SHA-256。仅在确认来源可信且文件完整时，参考 Apple 的首次打开说明。 <a href="https://support.apple.com/zh-cn/102445">Apple ↗</a></p><p>无需账号，成绩、设置与影车记录保存在本机。游戏不上传玩家数据。</p></article></section></main>
-<footer>DUST RIOT　4.1.1 <a href="https://github.com/YueeLi/DustRiot/issues">问题反馈 ↗</a></footer></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dust Riot · 狂沙暴走 for Mac</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css?v=411b"><meta property="og:image" content="https://yueeli.github.io/DustRiot/modes.jpg"></head>
+<body><nav class="wrap"><a class="brand" href="#"><img src="icon.png" width="48" alt="">Dust Riot</a><div><a href="#modes">玩法</a><a href="#guide">指南</a><a href="https://github.com/YueeLi/DustRiot">GitHub ↗</a><a href="index.html">English</a></div></nav>
+<header class="wrap pair"><div><h1>狂沙暴走<br><em>冲出峡谷。</em></h1>
+<p>从天脊绝壁一跃而下，在沙暴里甩开装甲战车。六种玩法，挑一辆车就能开跑。</p>
+<div class="row"><a class="solid" href="https://github.com/YueeLi/DustRiot/releases/download/v4.1.1/DustRiot-4.1.1-arm64.dmg">下载 Mac 版 ↓</a><button class="film">▶　看短片 · 0:54</button></div>
+<small>免费 · Apple 芯片 · macOS 14 及以上 · 简体中文</small>
+<a class="note" href="#install">如何安装狂沙暴走？</a></div>
+<figure><button class="hero" aria-label="播放游戏短片"><video muted playsinline preload="none" poster="garage.jpg" src="garage.mp4"></video></button><figcaption>09 号赛车　/　点击观看实机短片</figcaption></figure></header>
+<dialog aria-label="狂沙暴走"><button id="close" aria-label="关闭">×</button><video playsinline controls preload="none" poster="modes.jpg" src="film411.mp4"></video></dialog>
+<main><section id="modes"><div class="wrap pair"><article><b>01　/　六种玩法</b><h2>先跑哪一场？</h2><div class="tabs"><button data-src="r220.jpg" data-tip="三站累计积分，争夺总冠军。" aria-pressed="true">巡回赛</button><button data-src="r145.jpg" data-tip="每过一道红门，淘汰最后一辆车。" aria-pressed="false">末位淘汰</button><button data-src="r531.jpg" data-tip="冲过五道测速门，拼累计时速。" aria-pressed="false">测速争霸</button><button data-src="r613.jpg" data-tip="挑战个人纪录，和自己的影车再跑一场。" aria-pressed="false">个人计时</button><button data-src="r771.jpg" data-tip="看后视镜。战车锁定你时，变线或用氮气脱身。" aria-pressed="false">巨兽追逐</button><button data-src="r1270.jpg" data-tip="八辆车，一座矿坑。抢补给，留在安全圈内。" aria-pressed="false">废土竞技场</button></div><p id="tip" aria-live="polite">三站累计积分，争夺总冠军。</p></article><figure><img id="look" src="r220.jpg" alt="巡回赛"></figure></div></section>
+<section class="wrap pair"><figure><video controls muted playsinline preload="none" poster="pursuit.jpg" src="chase.mp4"></video></figure><article><b>02　/　夜间追逐</b><h2>盯住后视镜。</h2><p>入夜后，把沙尘暴也打开。车灯照出一段路，身后的重锤已经展开。等战车锁定，再按空格冲出去。</p><button class="film">▶　看短片 · 0:54</button></article></section>
+<section class="wrap" id="guide"><h2>第一次上赛道</h2><details id="install" open><summary>怎么安装？</summary><p>打开 DMG，把 Dust Riot 拖入“应用程序”后从那里启动。支持 Apple 芯片 Mac，系统要求 macOS 14 或更高版本。 <a href="https://github.com/YueeLi/DustRiot/releases/download/v4.1.1/SHA256SUMS.txt">SHA-256 ↗</a></p></details><details id="first" ><summary>首次打开时遇到安全提示？</summary><p>应用采用本地签名，未经 Apple 公证。请先核对下载来源和校验值。确认可信后，参考 Apple 的首次打开指南。 <a href="https://support.apple.com/zh-cn/102445">Apple ↗</a></p></details><details id="keys" ><summary>如何起步和驾驶？</summary><p>按 1 至 6 选玩法，左右方向键换赛道，A / D 换车，Enter 确认。倒计时五秒，按住 W 等绿灯。用 A / D 转向，S 刹车，空格开氮气，C 切换视角，V 回望。</p></details><details id="privacy" ><summary>需要联网吗？</summary><p>游戏可以完全离线运行，无需账号。设置、成绩和影车保存在本机。</p></details><div class="row"><a class="solid" href="https://github.com/YueeLi/DustRiot/releases/download/v4.1.1/DustRiot-4.1.1-arm64.dmg">下载 Mac 版 ↓</a><a href="https://github.com/YueeLi/DustRiot/issues">反馈问题 ↗</a></div></section></main>
+<footer class="wrap">Dust Riot　4.1.1 <a href="https://github.com/YueeLi/DustRiot/releases">GitHub Releases ↗</a></footer>
+<script>
+const dialog=document.querySelector('dialog'),film=dialog.querySelector('video'),hero=document.querySelector('.hero video')
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)hero.play().catch(()=>{})
+document.querySelectorAll('.film,.hero').forEach(b=>b.onclick=()=>{hero.pause();dialog.showModal();film.play().catch(()=>{})})
+document.querySelector('#close').onclick=()=>dialog.close()
+dialog.onclose=()=>film.pause()
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
+const buttons=document.querySelectorAll('.tabs button')
+buttons.forEach(b=>b.onclick=()=>{buttons.forEach(t=>t.setAttribute('aria-pressed',String(b===t)));const img=document.querySelector('#look');img.src=b.dataset.src;img.alt=b.textContent;document.querySelector('#tip').textContent=b.dataset.tip})
+if(location.hash==='#film')document.querySelector('.film').click()
+if(location.search==='?lang=zh'&&document.documentElement.lang==='en')location.replace('zh.html'+location.hash)
+</script></body></html>
